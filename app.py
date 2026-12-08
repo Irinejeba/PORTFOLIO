@@ -6,6 +6,11 @@ st.set_page_config(page_title="Irine Jeba | GenAI Specialist", page_icon="✨", 
 
 # ---------- PREMIUM STYLE ----------
 st.markdown("""
+@media (max-width: 768px) {
+  .hero-title, h1 { color: #111827 !important; font-size: 2rem !important; }
+  .hero-subtitle, p { color: #374151 !important; }
+  .stButton > button { color: white !important; background-color: black !important; }
+}
 <style>
 .stApp { background: linear-gradient(180deg, #FFF1F2 0%, #FFFFFF 50%, #EEF2FF 100%); }
 h1 { font-size: 3rem !important; }
