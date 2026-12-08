@@ -92,17 +92,18 @@ with tab2:
 
             st.write("**Try it - What is this Object?**")
             redshift = st.slider("Redshift (z) - How far is it?", 0.0, 5.0, 0.5, key="redshift")
-        
-            if st.button("Classify Object 🔭"):
-                if redshift > 1.0 and brightness > 19.0:
-                    st.success("✨ **QUASAR** - Super bright, super far! Black hole powered, billions of light years away!")
+
+            if st.button("Classify Object 🌌"):
+                if redshift > 1.0:
+                    st.success("✨ **QUASAR** - Super bright, super far! Black hole powered!")
                     st.balloons()
                 elif redshift > 0.3:
                     st.info("🌌 **GALAXY** - Collection of billions of stars, far away!")
                 else:
                     st.warning("⭐ **STAR** - Single star, close to us in Milky Way!")
 
-            st.caption("Dataset: SDSS - Sloan Digital Sky Survey | Features: Redshift, u,g,r,i,z, Class")
+
+            st.caption("Dataset: SDSS - Sloan Digital Sky Survey | Features: Redshift,  Class")
             st.link_button("View Project on GitHub", "https://github.com/irinejeba")
     st.divider()
     st.subheader("My Other Projects")
