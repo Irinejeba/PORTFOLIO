@@ -1,5 +1,7 @@
 import streamlit as st
 import random
+import streamlit as st
+st.markdown("<style> * { color: black !important; } </style>", unsafe_allow_html=True)
 
 st.set_page_config(page_title="Irine Jeba | GenAI Specialist", page_icon="✨", layout="wide")
 
