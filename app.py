@@ -20,8 +20,8 @@ div[data-testid="stMetric"] { background: white; padding: 15px; border-radius: 1
     background-color: black !important;
 }
 div[data-testid="stLinkButton"] > a {
-    color: white !important;
-    background-color: #F97316 !important;
+    color: #7C2D12 !important;
+    background-color: #FFCBA4 !important;
 }
 </style>
 """, unsafe_allow_html=True)
