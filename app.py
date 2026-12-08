@@ -65,7 +65,7 @@ with tab1:
     with c2:
         st.success("**🏥 2022 - MBA Hospital Management**\n\nLearned leadership, operations, how hospitals *actually* run. I learned to *manage* problems.")
     with c3:
-        st.warning("**🤖 2024 - GenAI @ Tech Panda**\n\nNow learning Python, LLMs, RAG. I learned to *solve* problems with AI.")
+        st.warning("**🤖 2026 - GenAI @ Tech Panda**\n\nNow learning Python, LLMs, RAG. I learned to *solve* problems with AI.")
     st.write("**Why me?** Because most AI people don't understand hospitals. Most hospital people don't understand AI. **I understand both.**")
     st.divider()
     st.subheader("🎨 My Interesting Learning Experience on LinkedIn")
