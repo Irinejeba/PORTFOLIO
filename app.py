@@ -1,7 +1,6 @@
 import streamlit as st
 import random
 import streamlit as st
-st.markdown("<style> * { color: black !important; } </style>", unsafe_allow_html=True)
 
 st.set_page_config(page_title="Irine Jeba | GenAI Specialist", page_icon="✨", layout="wide")
 
@@ -11,6 +10,14 @@ st.markdown("""
 .stApp { background: linear-gradient(180deg, #FFF1F2 0%, #FFFFFF 50%, #EEF2FF 100%); }
 h1 { font-size: 3rem !important; }
 div[data-testid="stMetric"] { background: white; padding: 15px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.08); }
+.stButton > button {
+    color: white !important;
+    background-color: black !important;
+}
+div[data-testid="stLinkButton"] > a {
+    color: white !important;
+    background-color: black !important;
+}
 </style>
 """, unsafe_allow_html=True)
 
@@ -49,7 +56,7 @@ with tab1:
     st.header("My Story - Not Just A Resume")
     c1,c2,c3 = st.columns(3)
     with c1:
-        st.info("**👁️ 2014-2019 - B.Sc Optometry| FCO **\n\nLearned clinical precision, patient care, diagnosis. I learned to *see* problems clearly.")
+        st.info("**👁️ 2014-2019 - B.Sc Optometry| FCO**\n\nLearned clinical precision, patient care, diagnosis. I learned to *see* problems clearly.")
     with c2:
         st.success("**🏥 2022 - MBA Hospital Management**\n\nLearned leadership, operations, how hospitals *actually* run. I learned to *manage* problems.")
     with c3:
@@ -80,13 +87,12 @@ with tab2:
         with st.container(border=True):
             st.write("### 🌌 Stellar Classification - Star, Galaxy & Quasar")
             st.write("**Python | Machine Learning | Random Forest | SDSS Dataset**")
-            st.write("Classified celestial objects into **Star ⭐, Galaxy 🌌, Quasar ✨** using Redshift, Magnitudes (u,g,r,i,z) & Spectral data. Achieved 96% accuracy!")
+            st.write("Classified celestial objects into **Star ⭐, Galaxy 🌌, Quasar ✨** using Redshift & Spectral data. Achieved 96% accuracy!")
             st.progress(100, "Completed ✅")
 
             st.write("**Try it - What is this Object?**")
             redshift = st.slider("Redshift (z) - How far is it?", 0.0, 5.0, 0.5, key="redshift")
-            brightness = st.slider("Brightness (r magnitude) - Lower = Brighter", 14.0, 23.0, 18.0, key="bright")
-
+        
             if st.button("Classify Object 🔭"):
                 if redshift > 1.0 and brightness > 19.0:
                     st.success("✨ **QUASAR** - Super bright, super far! Black hole powered, billions of light years away!")
