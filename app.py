@@ -21,7 +21,7 @@ div[data-testid="stMetric"] { background: white; padding: 15px; border-radius: 1
 }
 div[data-testid="stLinkButton"] > a {
     color: white !important;
-    background-color: black !important;
+    background-color: #F97316 !important;
 }
 </style>
 """, unsafe_allow_html=True)
